@@ -6,9 +6,12 @@ https://7c08icp0zh.execute-api.eu-west-3.amazonaws.com
 arteris-chatbot-aws-test-frontend-*
 
 #Start locally:
+
 ```
+
 cd ~/projects/arteris-chatbot-aws/dist/test
 python3 -m http.server 8002
+
  ```
 
 Front End test is served at: http://localhost:8002
