@@ -6,7 +6,8 @@ https://7c08icp0zh.execute-api.eu-west-3.amazonaws.com
 arteris-chatbot-aws-test-frontend-*
 
 #Start locally:
-```cd ~/projects/arteris-chatbot-aws/dist/test
+```
+cd ~/projects/arteris-chatbot-aws/dist/test
 python3 -m http.server 8002
  ```
 
@@ -23,8 +24,10 @@ http://arteris-chatbot-aws-prod-frontend-eu-west-3-598967424083.s3-website.eu-we
 *Public access blocked in S3 bucket permission*
 
 #Start locally:
-```cd ~/projects/arteris-chatbot-aws/dist/prod
-python3 -m http.server 8003```
+```
+cd ~/projects/arteris-chatbot-aws/dist/prod
+python3 -m http.server 8003
+```
 
 Front End test is served at: http://localhost:8003
 
