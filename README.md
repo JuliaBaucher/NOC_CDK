@@ -1,5 +1,12 @@
 # NOC_CDK
 
+##
+
+https://github.com/user-attachments/assets/b552abe5-5d05-4e0a-9a82-17aca9c28f0c
+
+CDK draft demo
+
+
 ###TEST
 
 https://7c08icp0zh.execute-api.eu-west-3.amazonaws.com 
